@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <!-- Security: only our own files may run; no inline scripts, no third-party code except Telegram's Mini App SDK. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://telegram.org; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://telegram.org; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests" />
   <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" content="#0b2d57" />
   <meta name="description" content="Tekshir — chet elda ishga ketishdan oldin ish taklifi va agentlikni tekshiring." />
@@ -17,6 +17,8 @@
   <script src="checker.js" defer></script>
   <script src="app.js" defer></script>
   <script src="tools.js" defer></script>
+  <script src="shot.js" defer></script>
+  <script src="extras.js" defer></script>
 </head>
 <body>
   <section class="hero">
@@ -39,6 +41,12 @@
           <textarea id="offer" maxlength="3000" autocomplete="off" spellcheck="false"></textarea>
           <div class="tools"><button class="tbtn" type="button" id="clearBtn"></button><button class="tbtn main" type="button" id="pasteBtn"></button></div>
         </div>
+        <div class="shot">
+          <button class="shotbtn" type="button" id="shotBtn"></button>
+          <input type="file" id="shotInput" accept="image/*" hidden />
+          <span class="shotnote" id="shotPrivate"></span>
+        </div>
+        <div class="shotrow"><div id="shotPreview"></div><div id="shotStatus" aria-live="polite"></div></div>
         <p class="live">⚡ <span id="liveNote"></span></p>
         <div class="chips" id="chips"></div>
         <button class="cta" type="button" id="checkBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span data-t="check_btn"></span></button>
@@ -67,7 +75,8 @@
     </section>
 
     <section class="view" id="v-help">
-      <div class="card lift"><h2 id="pricesTitle"></h2></div>
+      <div class="card lift sos-guide"><h2 id="sosTitle"></h2><div id="sosSteps"></div></div>
+      <div class="card"><h2 id="pricesTitle"></h2></div>
       <div id="pricesBox"></div>
       <div class="card"><h2 id="rightsTitle"></h2></div>
       <div id="rightsBox"></div>
@@ -78,6 +87,12 @@
       <div class="card lift install hidden" id="installCard">
         <div class="hrow"><span class="gi">📲</span><div><h2 id="instTitle"></h2><p class="sub" id="instSub"></p></div></div>
         <button class="cta" type="button" id="installBtn"></button>
+      </div>
+      <div class="card" id="lkCard">
+        <h2 id="lkTitle"></h2>
+        <p class="sub" id="lkSub"></p>
+        <input id="lkQ" maxlength="200" autocomplete="off" />
+        <div id="lkRes"></div>
       </div>
       <div class="card" id="payCard">
         <h2 id="payTitle"></h2>
@@ -92,6 +107,13 @@
         <div class="seg" id="priceDest"></div>
         <div class="prow"><input id="priceAmt" inputmode="decimal" maxlength="14" autocomplete="off" /><div class="seg small" id="priceCur"></div></div>
         <div id="priceRes"></div>
+      </div>
+      <div class="card" id="ctrCard">
+        <h2 id="ctrTitle"></h2>
+        <p class="sub" id="ctrSub"></p>
+        <textarea id="ctrText" maxlength="20000" spellcheck="false"></textarea>
+        <button class="cta" type="button" id="ctrBtn"></button>
+        <div id="ctrRes"></div>
       </div>
       <div class="card" id="quizCard">
         <h2 id="quizTitle"></h2>

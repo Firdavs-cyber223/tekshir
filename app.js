@@ -167,6 +167,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     $("checkBtn").addEventListener("click", () => doCheck(false));
+    document.addEventListener("tekshir:settext", (e) => { $("offer").value = String(e.detail.text || "").slice(0, 3000); show("check"); doCheck(false); });
     $("offer").addEventListener("input", () => { clearTimeout(liveTimer); liveTimer = setTimeout(() => doCheck(true), 250); });
     $("offer").addEventListener("blur", () => { if ($("offer").value.trim()) doCheck(false); });
     $("clearBtn").addEventListener("click", () => { $("offer").value = ""; doCheck(true); $("offer").focus(); });

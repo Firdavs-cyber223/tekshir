@@ -1,0 +1,6 @@
+﻿Third-party components bundled with Tekshir (all Apache License 2.0):
+- tesseract.js 7.0.0 and tesseract.js-core 7.0.0 (https://github.com/naptha/tesseract.js) - on-device text recognition
+- Tesseract "fast" language models eng, rus, uzb, uzb_cyrl (https://github.com/tesseract-ocr/tessdata_fast)
+- jsQR 1.4.0 (https://github.com/cozmo/jsQR) - QR code reading
+Full license texts: LICENSE-*.txt in this folder and https://www.apache.org/licenses/LICENSE-2.0
+
