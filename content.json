@@ -1,0 +1,88 @@
+{
+  "app_name": { "uz": "Tekshir", "ru": "Tekshir" },
+  "tagline": {
+    "uz": "Chet elda ishga ketishdan oldin tekshiring. Firibgarlarga pul bermang.",
+    "ru": "Проверьте перед отъездом на работу за границу. Не отдавайте деньги мошенникам."
+  },
+  "hotline": { "number": "1282", "site": "https://gov.uz/oz/migration" },
+  "disclaimer": {
+    "uz": "Tekshir — mustaqil yordamchi ilova. U huquqiy maslahat bermaydi va davlat xizmati emas. Har doim rasmiy manbalarda tekshiring: Migratsiya agentligi, ishonch telefoni 1282, gov.uz/migration.",
+    "ru": "Tekshir — независимое приложение-помощник. Оно не даёт юридических консультаций и не является госуслугой. Всегда проверяйте в официальных источниках: Агентство миграции, телефон доверия 1282, gov.uz/migration."
+  },
+  "prices": {
+    "uz": [
+      { "h": "🇰🇷 Koreya (E-9 viza)", "t": "Koreyaga ishga faqat davlat Migratsiya agentligi orqali yuboriladi (O'zbekiston–Koreya memorandumi). EPS-TOPIK imtihoni majburiy, narxi taxminan 28$. Agentlikning xizmat haqi 4,4 mln so'mga tushirilgan. Xususiy \"agent\" Koreya ishini sotsa — firibgarlik." },
+      { "h": "🇷🇺 Rossiya", "t": "Rossiyada qonuniy ishlash uchun patent kerak. Patent narxi viloyatga qarab farq qiladi — uni faqat rasmiy idoralarda to'lang. Patentni \"tez va arzon\" qilib beramiz degan vositachilardan ehtiyot bo'ling." },
+      { "h": "🌍 Boshqa davlatlar", "t": "Xususiy agentlik orqali ketayotgan bo'lsangiz, uning litsenziyasi borligini ilovadagi \"Agentlikni tekshirish\" bo'limida tekshiring. Shartnomani o'qimasdan va nusxasini olmasdan pul to'lamang." }
+    ],
+    "ru": [
+      { "h": "🇰🇷 Корея (виза E-9)", "t": "На работу в Корею отправляют только через государственное Агентство миграции (меморандум Узбекистан–Корея). Экзамен EPS-TOPIK обязателен, стоит около $28. Сбор Агентства снижен до 4,4 млн сумов. Если частный \"агент\" продаёт работу в Корее — это мошенничество." },
+      { "h": "🇷🇺 Россия", "t": "Для законной работы в России нужен патент. Его цена зависит от региона — оплачивайте только в официальных органах. Остерегайтесь посредников, обещающих патент \"быстро и дёшево\"." },
+      { "h": "🌍 Другие страны", "t": "Если едете через частное агентство, проверьте его лицензию в разделе \"Проверить агентство\". Не платите, не прочитав договор и не получив его копию." }
+    ]
+  },
+  "rights": {
+    "uz": [
+      { "h": "📄 Shartnoma", "t": "O'zingiz tushunadigan tilda yozma shartnoma talab qiling. Nusxasini (rasmini) telefoningizda saqlang: maosh, ish soati, yashash joyi yozilgan bo'lsin." },
+      { "h": "🛂 Pasport", "t": "Pasportingiz — sizniki. Ish beruvchi yoki vositachi uni olib qolishga haqli emas. Pasport va hujjatlarning rasmini telefoningizda va qarindoshlaringizda saqlang." },
+      { "h": "💵 Maosh berilmasa", "t": "Ish joyi, ish beruvchi nomi, ish kunlari va olgan pullaringizni yozib boring. Migratsiya agentligiga (1282) yoki elchixonaga murojaat qiling — Agentlik migrantlarga berilmagan maoshni undirishda yordam beradi." },
+      { "h": "🆘 Xavf ostida bo'lsangiz", "t": "Sizni qamab qo'yishsa, majburlashsa yoki tahdid qilishsa — mahalliy politsiyaga va O'zbekiston elchixonasiga darhol murojaat qiling. Ishonch telefoni: 1282." }
+    ],
+    "ru": [
+      { "h": "📄 Договор", "t": "Требуйте письменный договор на понятном вам языке. Сохраните его копию (фото) в телефоне: в нём должны быть зарплата, часы работы, жильё." },
+      { "h": "🛂 Паспорт", "t": "Ваш паспорт — ваш. Работодатель или посредник не имеет права его забирать. Храните фото паспорта и документов в телефоне и у родственников." },
+      { "h": "💵 Если не платят", "t": "Записывайте место работы, имя работодателя, рабочие дни и полученные деньги. Обратитесь в Агентство миграции (1282) или посольство — Агентство помогает взыскать невыплаченную зарплату." },
+      { "h": "🆘 Если вы в опасности", "t": "Если вас удерживают, принуждают или угрожают — сразу обращайтесь в местную полицию и посольство Узбекистана. Телефон доверия: 1282." }
+    ]
+  },
+  "ui": {
+    "uz": {
+      "tab_check": "Tekshirish", "tab_agency": "Agentlik", "tab_prices": "Narxlar", "tab_rights": "Huquqlar", "tab_report": "Xabar",
+      "check_title": "E'lon yoki xabarni tekshiring",
+      "check_hint": "Ish taklifi matnini shu yerga qo'ying (Telegram, Instagram, OLX e'loni yoki agent yozgan xabar).",
+      "check_btn": "Tekshirish",
+      "res_red": "🔴 Xavfli! Firibgarlik belgilari ko'p",
+      "res_yellow": "🟡 Ehtiyot bo'ling",
+      "res_green": "🟢 Aniq xavf belgisi topilmadi",
+      "res_green_note": "Bu xavfsiz degani emas. Pul to'lashdan oldin agentlik litsenziyasini tekshiring va 1282 ga qo'ng'iroq qiling.",
+      "found": "Topilgan belgilar:",
+      "agency_title": "Agentlikni tekshirish",
+      "agency_hint": "Agentlik nomi yoki litsenziya raqamini yozing",
+      "agency_found": "✅ Rasmiy ro'yxatda bor",
+      "agency_not_found": "⚠️ Rasmiy ro'yxatda topilmadi",
+      "agency_not_found_note": "Bu agentlik litsenziyali xususiy bandlik agentliklari ro'yxatida yo'q. Unga pul to'lamang va 1282 ga qo'ng'iroq qiling.",
+      "agency_korea_note": "Eslatma: Koreyaga ishga faqat davlat Migratsiya agentligi yuboradi — litsenziyali xususiy agentlik ham Koreya E-9 ishini sota olmaydi.",
+      "license": "Litsenziya", "address": "Manzil", "contact": "Aloqa",
+      "registry_note": "Manba: gov.uz — litsenziyali xususiy bandlik agentliklari reestri.",
+      "report_title": "Firibgar haqida xabar bering",
+      "report_hint": "Sizni aldashga urinishganmi? Boshqalarni ogohlantiring. Xabarlar bir necha marta tasdiqlangandan keyingina ko'rsatiladi.",
+      "report_btn": "Telegram bot orqali xabar berish",
+      "call": "1282 ga qo'ng'iroq",
+      "lang": "Русский"
+    },
+    "ru": {
+      "tab_check": "Проверка", "tab_agency": "Агентство", "tab_prices": "Цены", "tab_rights": "Права", "tab_report": "Сообщить",
+      "check_title": "Проверьте объявление или сообщение",
+      "check_hint": "Вставьте сюда текст предложения о работе (из Telegram, Instagram, OLX или сообщение агента).",
+      "check_btn": "Проверить",
+      "res_red": "🔴 Опасно! Много признаков мошенничества",
+      "res_yellow": "🟡 Будьте осторожны",
+      "res_green": "🟢 Явных признаков опасности не найдено",
+      "res_green_note": "Это не значит, что всё безопасно. Перед оплатой проверьте лицензию агентства и позвоните 1282.",
+      "found": "Найденные признаки:",
+      "agency_title": "Проверить агентство",
+      "agency_hint": "Введите название агентства или номер лицензии",
+      "agency_found": "✅ Есть в официальном реестре",
+      "agency_not_found": "⚠️ Не найдено в официальном реестре",
+      "agency_not_found_note": "Этого агентства нет в реестре лицензированных частных агентств занятости. Не платите ему и позвоните 1282.",
+      "agency_korea_note": "Важно: на работу в Корею отправляет только государственное Агентство миграции — даже лицензированное частное агентство не может продавать работу по визе E-9.",
+      "license": "Лицензия", "address": "Адрес", "contact": "Контакты",
+      "registry_note": "Источник: gov.uz — реестр лицензированных частных агентств занятости.",
+      "report_title": "Сообщите о мошеннике",
+      "report_hint": "Вас пытались обмануть? Предупредите других. Сообщения показываются только после нескольких подтверждений.",
+      "report_btn": "Сообщить через Telegram-бот",
+      "call": "Позвонить 1282",
+      "lang": "O'zbekcha"
+    }
+  }
+}

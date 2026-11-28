@@ -1,0 +1,100 @@
+﻿<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!-- Security: only our own files may run; no inline scripts, no third-party code except Telegram's Mini App SDK. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://telegram.org; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#0b2d57" />
+  <meta name="description" content="Tekshir — chet elda ishga ketishdan oldin ish taklifi va agentlikni tekshiring." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Tekshir — ish taklifini tekshiring</title>
+  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
+  <script src="checker.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <section class="hero">
+    <div class="top">
+      <img class="logo" src="icon.svg" alt="" />
+      <span class="brand">Tekshir</span>
+      <div class="lang"><button type="button" data-l="uz">UZ</button><button type="button" data-l="ru">RU</button></div>
+    </div>
+    <h1 id="heroTitle"></h1>
+    <p id="heroSub"></p>
+    <div class="badges"><span class="badge" id="b1"></span><span class="badge" id="b2"></span><span class="badge" id="b3"></span></div>
+  </section>
+
+  <div class="wrap">
+    <section class="view on" id="v-check">
+      <div class="card lift">
+        <h2 data-t="check_title"></h2>
+        <p class="sub" data-t="check_hint"></p>
+        <div class="field">
+          <textarea id="offer" maxlength="3000" autocomplete="off" spellcheck="false"></textarea>
+          <div class="tools"><button class="tbtn" type="button" id="clearBtn"></button><button class="tbtn main" type="button" id="pasteBtn"></button></div>
+        </div>
+        <p class="live">⚡ <span id="liveNote"></span></p>
+        <div class="chips" id="chips"></div>
+        <button class="cta" type="button" id="checkBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span data-t="check_btn"></span></button>
+        <div id="checkRes" aria-live="polite"></div>
+      </div>
+      <div class="card">
+        <div class="hrow"><h2 id="histTitle"></h2><button class="link" type="button" id="histClear"></button></div>
+        <p class="sub" id="histNote"></p>
+        <div id="histBox"></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-agency">
+      <div class="card lift">
+        <h2 data-t="agency_title"></h2>
+        <p class="sub" id="agSub"></p>
+        <input id="agQ" maxlength="100" autocomplete="off" />
+        <div id="agRes"></div>
+        <div class="src">🏛️ <span data-t="registry_note"></span></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-scams">
+      <div class="card lift"><h2 id="scamsTitle"></h2><p class="sub" id="scamsSub"></p></div>
+      <div id="scamsBox"></div>
+    </section>
+
+    <section class="view" id="v-help">
+      <div class="card lift"><h2 id="pricesTitle"></h2></div>
+      <div id="pricesBox"></div>
+      <div class="card"><h2 id="rightsTitle"></h2></div>
+      <div id="rightsBox"></div>
+      <div class="card info-card" id="privacy"></div>
+    </section>
+
+    <section class="view" id="v-report">
+      <div class="card lift">
+        <h2 data-t="report_title"></h2>
+        <p class="sub" data-t="report_hint"></p>
+        <a class="cta" id="reportBtn" href="#" rel="noopener">🚩 <span data-t="report_btn"></span></a>
+      </div>
+    </section>
+
+    <a class="card sos" href="tel:1282">
+      <span class="gi">📞</span>
+      <span><b>1282</b><span id="sosSub"></span></span>
+      <span class="go" id="sosGo"></span>
+    </a>
+    <p class="disc" id="disclaimer"></p>
+  </div>
+
+  <nav aria-label="menu">
+    <button type="button" data-v="check" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg><i data-t="tab_check"></i></button>
+    <button type="button" data-v="agency"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5"/></svg><i data-t="tab_agency"></i></button>
+    <button type="button" data-v="scams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg><i id="tabScams"></i></button>
+    <button type="button" data-v="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h5"/></svg><i id="tabHelp"></i></button>
+    <button type="button" data-v="report"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg><i data-t="tab_report"></i></button>
+  </nav>
+</body>
+</html>

@@ -1,0 +1,685 @@
+{
+ "source": "https://gov.uz/ru/migration/activity_page/xususiy-bandlik-agentliklari_",
+ "note": "Registry of private employment agencies licensed in Uzbekistan (official gov.uz page).",
+ "header": [
+  "№",
+  "Название частного агентства занятости",
+  "Адрес",
+  "Руководитель, телефон, электронная почта",
+  "Номер лицензии и дата выдачи"
+ ],
+ "agencies": [
+  {
+   "name": "ООО \"Reiwa xususiy bandlik agentligi\"",
+   "address": "Андиджанская область,\nг. Андиджан, улица Бобуршох, дом 11",
+   "contact": "Хамракулов Бекзодбек Маматали угли\n+998(95) 204-09-80,\n+998(90) 945-07-11\nuzbek.recruit@gmail.com",
+   "license": "22",
+   "license_date": "18.01.2019",
+   "raw": [
+    "1",
+    "ООО \"Reiwa xususiy bandlik agentligi\"",
+    "Андиджанская область,\nг. Андиджан, улица Бобуршох, дом 11",
+    "Хамракулов Бекзодбек Маматали угли\n+998(95) 204-09-80,\n+998(90) 945-07-11\nuzbek.recruit@gmail.com",
+    "№0022\n18.01.2019 г."
+   ]
+  },
+  {
+   "name": "ООО \"Migo Overseas Consulting xususiy bandlik agentligi\"",
+   "address": "Наманганская область, г. Наманган, улица У. Носир, дом 5-А",
+   "contact": "Мамадханов Исломбек Зафар угли\n+998(91) 035-45-73\nINFO@YUME.UZ",
+   "license": "36",
+   "license_date": "11.02.2019",
+   "raw": [
+    "2",
+    "ООО \"Migo Overseas Consulting xususiy bandlik agentligi\"",
+    "Наманганская область, г. Наманган, улица У. Носир, дом 5-А",
+    "Мамадханов Исломбек Зафар угли\n+998(91) 035-45-73\nINFO@YUME.UZ",
+    "№0036\n11.02.2019 г."
+   ]
+  },
+  {
+   "name": "ООО \"Turon World Cooperation xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Шайхантахурский район, ул. Абай, д.13А",
+   "contact": "Журахонов Исломжон Тухтасин угли\n+998(88) 600-00-30,\n+998(78) 147-00-30,\nInfo@turonworld.uz",
+   "license": "76",
+   "license_date": "25.11.2020",
+   "raw": [
+    "3",
+    "ООО \"Turon World Cooperation xususiy bandlik agentligi\"",
+    "г. Ташкент, Шайхантахурский район, ул. Абай, д.13А",
+    "Журахонов Исломжон Тухтасин угли\n+998(88) 600-00-30,\n+998(78) 147-00-30,\nInfo@turonworld.uz",
+    "№0076\n25.11.2020 г."
+   ]
+  },
+  {
+   "name": "ООО \"Specialist Group xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Чиланзарский район, ул. Бунёдкор, д.118",
+   "contact": "Мамаджанов Кодир Гафурович\n+998(95) 050-55-58,\n+998(55) 514-55-58\ninfo@specialist.uz",
+   "license": "78",
+   "license_date": "07.04.2021",
+   "raw": [
+    "4",
+    "ООО \"Specialist Group xususiy bandlik agentligi\"",
+    "г. Ташкент, Чиланзарский район, ул. Бунёдкор, д.118",
+    "Мамаджанов Кодир Гафурович\n+998(95) 050-55-58,\n+998(55) 514-55-58\ninfo@specialist.uz",
+    "№0078\n07.04.2021 г."
+   ]
+  },
+  {
+   "name": "ООО \"Naimix xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирзо-Улугбекский район, ул. Буюк Ипак Йули, д.434",
+   "contact": "Тахиров Алишер Ибрагимович\n+998 71 205 05 00\n+998 98 333-87-97\nnaimixxususiybandlik@gmail.com",
+   "license": "79",
+   "license_date": "27.01.2022",
+   "raw": [
+    "5",
+    "ООО \"Naimix xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирзо-Улугбекский район, ул. Буюк Ипак Йули, д.434",
+    "Тахиров Алишер Ибрагимович\n+998 71 205 05 00\n+998 98 333-87-97\nnaimixxususiybandlik@gmail.com",
+    "№0079\n27.01.2022 г.\nВременно приостановлено"
+   ]
+  },
+  {
+   "name": "ООО \"Common Sense xususiy bandlik agentligi\"",
+   "address": "Самаркандская область, г. Самарканд, Саид МСГ, ул. Амир Темур, дом 118",
+   "contact": "Соатова Жамила Маруповна\n+998 95 000 15 47\n+998 91 532 33 07\nvaxobov8121@gmail.com",
+   "license": "19154",
+   "license_date": "03.02.2023",
+   "raw": [
+    "6",
+    "ООО \"Common Sense xususiy bandlik agentligi\"",
+    "Самаркандская область, г. Самарканд, Саид МСГ, ул. Амир Темур, дом 118",
+    "Соатова Жамила Маруповна\n+998 95 000 15 47\n+998 91 532 33 07\nvaxobov8121@gmail.com",
+    "№1915469\n03.02.2023 г."
+   ]
+  },
+  {
+   "name": "ООО \"Dhaef Global xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирзо-Улугбекский район, ул. Чуст, Элобод МФЙ, д.1",
+   "contact": "Атабаев Равшан Маратович\n+998 (77) 275-05-50,\n+998 (77) 270-05-50\ndhaefglobal@gmail.com,\nuzb@dhaef.com",
+   "license": "70166",
+   "license_date": "23.03.2023",
+   "raw": [
+    "7",
+    "ООО \"Dhaef Global xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирзо-Улугбекский район, ул. Чуст, Элобод МФЙ, д.1",
+    "Атабаев Равшан Маратович\n+998 (77) 275-05-50,\n+998 (77) 270-05-50\ndhaefglobal@gmail.com,\nuzb@dhaef.com",
+    "№070166\n23.03.2023 г."
+   ]
+  },
+  {
+   "name": "ООО \"Job maker xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Яккасарайский район, Конституция МСГ, ул. Тафаккур, д.9Б",
+   "contact": "Хамдамов Асадулло\n+998 (99) 036-36-62\nInfo@nurmigration.uz",
+   "license": "10992",
+   "license_date": "24.05.2023",
+   "raw": [
+    "8",
+    "ООО \"Job maker xususiy bandlik agentligi\"",
+    "г. Ташкент, Яккасарайский район, Конституция МСГ, ул. Тафаккур, д.9Б",
+    "Хамдамов Асадулло\n+998 (99) 036-36-62\nInfo@nurmigration.uz",
+    "No1099274\n24.05.2023 г."
+   ]
+  },
+  {
+   "name": "ООО \"The Best-Staff xususiy bandlik agentligi\"",
+   "address": "Самаркандская область, г. Самарканд, Ташкент МСГ, дом 108",
+   "contact": "Сайдалиев Бахром Эркниевич\n+998(99) 828-74-00,\ninfo@the-best-staff.uz",
+   "license": "17374",
+   "license_date": "28.11.2023",
+   "raw": [
+    "9",
+    "ООО \"The Best-Staff xususiy bandlik agentligi\"",
+    "Самаркандская область, г. Самарканд, Ташкент МСГ, дом 108",
+    "Сайдалиев Бахром Эркниевич\n+998(99) 828-74-00,\ninfo@the-best-staff.uz",
+    "№173740\n28.11.2023 г."
+   ]
+  },
+  {
+   "name": "ООО \"Mir Power xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Юнусабадский район, Юртобод МСГ, 19-массив, д.15/16",
+   "contact": "Раджабов Шохрух Хайдар угли\n+998 (90) 112 19 11\nmirshodjonpower@gmail.com",
+   "license": "12965",
+   "license_date": "01.03.2024",
+   "raw": [
+    "10",
+    "ООО \"Mir Power xususiy bandlik agentligi\"",
+    "г. Ташкент, Юнусабадский район, Юртобод МСГ, 19-массив, д.15/16",
+    "Раджабов Шохрух Хайдар угли\n+998 (90) 112 19 11\nmirshodjonpower@gmail.com",
+    "№1296526\n01.03.2024 г."
+   ]
+  },
+  {
+   "name": "ООО \"Horizon Work xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Чиланзарский район, Козирабод МСГ, ул. Чупонота, д.13",
+   "contact": "Мавлянов Озоджон Тургун угли\n+998(93) 399-87-87,\n+998(77) 310-21-33",
+   "license": "29797",
+   "license_date": "12.06.2024",
+   "raw": [
+    "11",
+    "ООО \"Horizon Work xususiy bandlik agentligi\"",
+    "г. Ташкент, Чиланзарский район, Козирабод МСГ, ул. Чупонота, д.13",
+    "Мавлянов Озоджон Тургун угли\n+998(93) 399-87-87,\n+998(77) 310-21-33",
+    "№297974\n12.06.2024 г."
+   ]
+  },
+  {
+   "name": "ООО \"World Wide Immigration xususiy bandlik agentligi\"",
+   "address": "Самаркандская область, г. Самарканд, ул. Фирдавсий, д.73",
+   "contact": "Садуллаев Рустам Ильхомович\n+998 (95) 230-88-00",
+   "license": "32142",
+   "license_date": "16.07.2024",
+   "raw": [
+    "12",
+    "ООО \"World Wide Immigration xususiy bandlik agentligi\"",
+    "Самаркандская область, г. Самарканд, ул. Фирдавсий, д.73",
+    "Садуллаев Рустам Ильхомович\n+998 (95) 230-88-00",
+    "№321425\n16.07.2024 г."
+   ]
+  },
+  {
+   "name": "ООО \"The Kasb xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Яшнабадский район, Туйтепа МСГ, ул. Содик Азимов, д.54",
+   "contact": "Игамбердиев Шарафиддин Хатам угли\n+998(94) 993-22-22",
+   "license": "47384",
+   "license_date": "16.07.2024",
+   "raw": [
+    "13",
+    "ООО \"The Kasb xususiy bandlik agentligi\"",
+    "г. Ташкент, Яшнабадский район, Туйтепа МСГ, ул. Содик Азимов, д.54",
+    "Игамбердиев Шарафиддин Хатам угли\n+998(94) 993-22-22",
+    "№473842\n16.07.2024 г."
+   ]
+  },
+  {
+   "name": "ООО \"Best Globalize xususiy bandlik agentligi\"",
+   "address": "Г. Ташкент, Мирабадский район, МСГ Байнанминал, улица Нукус, дом 85",
+   "contact": "Зарипов Жахонгирбек Рахматжонович\n+99878 333-00-17\n+99899 985-91-97\nbestglxba@gmail.com",
+   "license": "61418",
+   "license_date": "07.02.2025",
+   "raw": [
+    "14",
+    "ООО \"Best Globalize xususiy bandlik agentligi\"",
+    "Г. Ташкент, Мирабадский район, МСГ Байнанминал, улица Нукус, дом 85",
+    "Зарипов Жахонгирбек Рахматжонович\n+99878 333-00-17\n+99899 985-91-97\nbestglxba@gmail.com",
+    "№614186\n07.02.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Gotalent International xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирободский район, Банокатий МСГ, ул. Банокатий, д.223",
+   "contact": "Бухаров Улугбек Баходирович\n+998 (99) 890-99-00\n+972555072099\ninfo@gotalentinternational.com",
+   "license": "44392",
+   "license_date": "14.02.2025",
+   "raw": [
+    "15",
+    "ООО \"Gotalent International xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирободский район, Банокатий МСГ, ул. Банокатий, д.223",
+    "Бухаров Улугбек Баходирович\n+998 (99) 890-99-00\n+972555072099\ninfo@gotalentinternational.com",
+    "№44392831\n14.02.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"GlobalHR xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирзо-Улугбекский район, Мустакиллик МФЙ, пл. Хамид Олимжон, д.4Б",
+   "contact": "Матназаров Мурат Усманович\n+998(95) 839-99-99\ninfo@global-hr.uz",
+   "license": "66195",
+   "license_date": "12.03.2025",
+   "raw": [
+    "16",
+    "ООО \"GlobalHR xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирзо-Улугбекский район, Мустакиллик МФЙ, пл. Хамид Олимжон, д.4Б",
+    "Матназаров Мурат Усманович\n+998(95) 839-99-99\ninfo@global-hr.uz",
+    "№661953\n12.03.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"International migration line xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Юнусабадский район, Бодомзор МФЙ, ул. Богишамол (Наманган), д.57",
+   "contact": "Холматов Жобир Эркинович\n+998952168888\nhalimov5005@mail.ru",
+   "license": "71883",
+   "license_date": "15.04.2025",
+   "raw": [
+    "17",
+    "ООО \"International migration line xususiy bandlik agentligi\"",
+    "г. Ташкент, Юнусабадский район, Бодомзор МФЙ, ул. Богишамол (Наманган), д.57",
+    "Холматов Жобир Эркинович\n+998952168888\nhalimov5005@mail.ru",
+    "№718832\n15.04.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Work expert xususiy bandlik agentligi\"",
+   "address": "Самаркандская область, город Самарканд, МСГ Ходжа Юсуф, улица Бирлик, д.28",
+   "contact": "Собиров Комилжон Акрам угли\n+998 (99) 362-77-77\nikromsattorov777@gmail.com",
+   "license": "72180",
+   "license_date": "16.04.2025",
+   "raw": [
+    "18",
+    "ООО \"Work expert xususiy bandlik agentligi\"",
+    "Самаркандская область, город Самарканд, МСГ Ходжа Юсуф, улица Бирлик, д.28",
+    "Собиров Комилжон Акрам угли\n+998 (99) 362-77-77\nikromsattorov777@gmail.com",
+    "№721809\n16.04.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Viza master xususiy bandlik agentligi\"",
+   "address": "Бухарская область, г. Бухара, МСГ Шайх-ул Олам, ул. Хафиза Таниша Бухари, д.403",
+   "contact": "Атоев Салохиддин Бахриддинович\n+998956087070,\n+998956080070\nmain@vizamaster.uz",
+   "license": "75859",
+   "license_date": "07.05.2025",
+   "raw": [
+    "19",
+    "ООО \"Viza master xususiy bandlik agentligi\"",
+    "Бухарская область, г. Бухара, МСГ Шайх-ул Олам, ул. Хафиза Таниша Бухари, д.403",
+    "Атоев Салохиддин Бахриддинович\n+998956087070,\n+998956080070\nmain@vizamaster.uz",
+    "№758595\n07.05.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Diamor xususiy bandlik agentligi\"",
+   "address": "Кашкадарьинская область, г. Карши, МСГ Карликхона, ул. Махмуда Кашгари, д.2/79",
+   "contact": "Рахмонова Дилфуза Тожиддиновна\n+998 55 404 77 77\ninfo@diamor.uz",
+   "license": "77131",
+   "license_date": "14.05.2025",
+   "raw": [
+    "20",
+    "ООО \"Diamor xususiy bandlik agentligi\"",
+    "Кашкадарьинская область, г. Карши, МСГ Карликхона, ул. Махмуда Кашгари, д.2/79",
+    "Рахмонова Дилфуза Тожиддиновна\n+998 55 404 77 77\ninfo@diamor.uz",
+    "№771317\n14.05.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Fairness japan xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Учтепинский район, МСГ Хамдуст, квартал 25, дом 20-а",
+   "contact": "Джумаев Рахмонали Комилджонович\n+998906330222\nshinji0222kun@yahoo.co.jp",
+   "license": "78469",
+   "license_date": "22.05.2025",
+   "raw": [
+    "21",
+    "ООО \"Fairness japan xususiy bandlik agentligi\"",
+    "г. Ташкент, Учтепинский район, МСГ Хамдуст, квартал 25, дом 20-а",
+    "Джумаев Рахмонали Комилджонович\n+998906330222\nshinji0222kun@yahoo.co.jp",
+    "№784692\n22.05.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Getwork xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Юнусабадский район, МСГ Мирзо Улугбек, улица Кичик халка автомобиль йули, 34/36",
+   "contact": "Абдукодиров Даврон Шерзод угли\n+99878 555-11-66\ninfo@getwork.uz",
+   "license": "79018",
+   "license_date": "26.05.2025",
+   "raw": [
+    "22",
+    "ООО \"Getwork xususiy bandlik agentligi\"",
+    "г. Ташкент, Юнусабадский район, МСГ Мирзо Улугбек, улица Кичик халка автомобиль йули, 34/36",
+    "Абдукодиров Даврон Шерзод угли\n+99878 555-11-66\ninfo@getwork.uz",
+    "№790188\n26.05.2025 г."
+   ]
+  },
+  {
+   "name": "СП ООО \"Garant immigration xususiy bandlik agentligi\"",
+   "address": "Самаркандская область, г. Самарканд, МСГ Боги Темур, ул. Фирдавсий, д.16",
+   "contact": "Давронов Рустам Алишерович\n+998 97 977 27 27\ngarant.immigration.xba@gmail.com",
+   "license": "79676",
+   "license_date": "29.05.2025",
+   "raw": [
+    "23",
+    "СП ООО \"Garant immigration xususiy bandlik agentligi\"",
+    "Самаркандская область, г. Самарканд, МСГ Боги Темур, ул. Фирдавсий, д.16",
+    "Давронов Рустам Алишерович\n+998 97 977 27 27\ngarant.immigration.xba@gmail.com",
+    "№796763\n29.05.2025"
+   ]
+  },
+  {
+   "name": "ООО \"Youth globe xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Чиланзарский район, МСГ 2-Чарх Камолон, проспект Бунёдкор, дом 3-а",
+   "contact": "Эшмурадов Шерзод Абдимуродович\n+998 78 555 86 86\ninfo@youthglobe.uz",
+   "license": "81885",
+   "license_date": "11.06.2025",
+   "raw": [
+    "24",
+    "ООО \"Youth globe xususiy bandlik agentligi\"",
+    "г. Ташкент, Чиланзарский район, МСГ 2-Чарх Камолон, проспект Бунёдкор, дом 3-а",
+    "Эшмурадов Шерзод Абдимуродович\n+998 78 555 86 86\ninfo@youthglobe.uz",
+    "№818851\n11.06.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Jobbridge xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Яккасарайский район, ул. Шота Руставели, 150",
+   "contact": "Нормуродов Кобил Кудратович\n+998 78 113 96 90\n+998 95 961 09 90\n+998 95 851 09 90\ninfo@jobbridge.uz",
+   "license": "83080",
+   "license_date": "16.06.2025",
+   "raw": [
+    "25",
+    "ООО \"Jobbridge xususiy bandlik agentligi\"",
+    "г. Ташкент, Яккасарайский район, ул. Шота Руставели, 150",
+    "Нормуродов Кобил Кудратович\n+998 78 113 96 90\n+998 95 961 09 90\n+998 95 851 09 90\ninfo@jobbridge.uz",
+    "№830809\n16.06.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Aimjob xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Шайхантахурский район, МСГ \"Гулбозор,\" ул. Заркайнар, д.39",
+   "contact": "Саноев Сулаймон Саидкулович\n+998 55 520 10 01\ninfo@aimjob.uz",
+   "license": "15203",
+   "license_date": "18.06.2025",
+   "raw": [
+    "26",
+    "ООО \"Aimjob xususiy bandlik agentligi\"",
+    "г. Ташкент, Шайхантахурский район, МСГ \"Гулбозор,\" ул. Заркайнар, д.39",
+    "Саноев Сулаймон Саидкулович\n+998 55 520 10 01\ninfo@aimjob.uz",
+    "№ 1520360\n18.06.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Worknet xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирзо-Улугбекский районб , ул. Халкобод-2, дом 65/2",
+   "contact": "Собиров Мансур Хакимжонович\n+998 78 113 66 14\nmansursobirov93@gmail.com",
+   "license": "86479",
+   "license_date": "01.07.2025",
+   "raw": [
+    "27",
+    "ООО \"Worknet xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирзо-Улугбекский районб , ул. Халкобод-2, дом 65/2",
+    "Собиров Мансур Хакимжонович\n+998 78 113 66 14\nmansursobirov93@gmail.com",
+    "№864795\n01.07.2025 г."
+   ]
+  },
+  {
+   "name": "СП ООО \"Gilen jobs xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Яшнабадский район, МСГ Туйтепа, улица Содика Азимова, дом 68",
+   "contact": "Кузьмина Диана Анатольевна\n+998 50 333 22 00\ninfo.gilenjobs@gmail.com",
+   "license": "87575",
+   "license_date": "07.07.2025",
+   "raw": [
+    "28",
+    "СП ООО \"Gilen jobs xususiy bandlik agentligi\"",
+    "г. Ташкент, Яшнабадский район, МСГ Туйтепа, улица Содика Азимова, дом 68",
+    "Кузьмина Диана Анатольевна\n+998 50 333 22 00\ninfo.gilenjobs@gmail.com",
+    "№875759\n07.07.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Interwork xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Яшнабадский район, МСГ Туйтепа, улица Содика Азимова, дом 54, квартира 22",
+   "contact": "Рахматиллаев Зиёдилла Шукурулла угли\n+998 55 514 10 07\nInfo@interwork.uz",
+   "license": "92717",
+   "license_date": "29.07.2025",
+   "raw": [
+    "29",
+    "ООО \"Interwork xususiy bandlik agentligi\"",
+    "г. Ташкент, Яшнабадский район, МСГ Туйтепа, улица Содика Азимова, дом 54, квартира 22",
+    "Рахматиллаев Зиёдилла Шукурулла угли\n+998 55 514 10 07\nInfo@interwork.uz",
+    "№927175\n29.07.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Oukaway xususiy bandlik agentligi\"",
+   "address": "Наманганская область, г. Наманган, МСГ Сардоба, ул. Алишера Навои, 58",
+   "contact": "Мадимаров Аброржон Заиржон угли\n+998777080908\noukawayllc@gmail.com",
+   "license": "94684",
+   "license_date": "07.08.2025",
+   "raw": [
+    "30",
+    "ООО \"Oukaway xususiy bandlik agentligi\"",
+    "Наманганская область, г. Наманган, МСГ Сардоба, ул. Алишера Навои, 58",
+    "Мадимаров Аброржон Заиржон угли\n+998777080908\noukawayllc@gmail.com",
+    "№946845\n07.08.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Bestwill xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирободский район, ул. Нукус, д.72Б",
+   "contact": "Холиков Бахромжон Илхомжонович\n+998 55 511 05 10\ninfo@bestwill.uz",
+   "license": "10221",
+   "license_date": "10.09.2025",
+   "raw": [
+    "31",
+    "ООО \"Bestwill xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирободский район, ул. Нукус, д.72Б",
+    "Холиков Бахромжон Илхомжонович\n+998 55 511 05 10\ninfo@bestwill.uz",
+    "№1022154\n10.09.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"World bridge xususiy bandlik agentligi\"",
+   "address": "Бухарская область, г. Бухара, МСГ Ситораи Мохи Хоса, ул. Гиждувон, 252",
+   "contact": "Бахромов Бехруз Исмоилович\n+998 99 566 88 44\ninfo@worldbridge.uz",
+   "license": "11212",
+   "license_date": "30.10.2025",
+   "raw": [
+    "32",
+    "ООО \"World bridge xususiy bandlik agentligi\"",
+    "Бухарская область, г. Бухара, МСГ Ситораи Мохи Хоса, ул. Гиждувон, 252",
+    "Бахромов Бехруз Исмоилович\n+998 99 566 88 44\ninfo@worldbridge.uz",
+    "№1121223\n30.10.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Gate xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирабадский район, МСГ Янги Мирабад, ул. Нукус, 71",
+   "contact": "Карабаев Хуршед Хуррамович\n+998(78)555-24-91\n+998(33)981-33-33\nxbagate@gmail.com",
+   "license": "11218",
+   "license_date": "30.10.2025",
+   "raw": [
+    "33",
+    "ООО \"Gate xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирабадский район, МСГ Янги Мирабад, ул. Нукус, 71",
+    "Карабаев Хуршед Хуррамович\n+998(78)555-24-91\n+998(33)981-33-33\nxbagate@gmail.com",
+    "№1121843\n30.10.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Immigration service xususiy bandlik agentligi\"",
+   "address": "Самаркандская область, Самаркандский район, МСГ Урташик, ул. Регистан, д. 15",
+   "contact": "Таваккалов Ислом Эгамович\n+998 95 300 55 55\nimmigration.servicexba@yahoo.com",
+   "license": "11860",
+   "license_date": "26.11.2025",
+   "raw": [
+    "34",
+    "ООО \"Immigration service xususiy bandlik agentligi\"",
+    "Самаркандская область, Самаркандский район, МСГ Урташик, ул. Регистан, д. 15",
+    "Таваккалов Ислом Эгамович\n+998 95 300 55 55\nimmigration.servicexba@yahoo.com",
+    "№1186051\n26.11.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Visacentrum xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Яккасарайский район, МСГ Хамид Сулаймон, улица Глинка, д.33",
+   "contact": "Мариббеков Бобирбек Ходжиакбар угли\n+998 78 333 97 97\nVisa.centrum.uz@gmail.com",
+   "license": "11854",
+   "license_date": "26.11.2025",
+   "raw": [
+    "35",
+    "ООО \"Visacentrum xususiy bandlik agentligi\"",
+    "г. Ташкент, Яккасарайский район, МСГ Хамид Сулаймон, улица Глинка, д.33",
+    "Мариббеков Бобирбек Ходжиакбар угли\n+998 78 333 97 97\nVisa.centrum.uz@gmail.com",
+    "№1185434\n26.11.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Resurs export group xususiy bandlik agentligi\"",
+   "address": "Бухарская область, Каганский район, Беклар МСГ, к-к Катта-Мачит, д.287",
+   "contact": "Очилов Голиб Ражаббоевич\n+998 97 454 45 00\nResursexportgroup@gmail.com",
+   "license": "12181",
+   "license_date": "10.12.2025",
+   "raw": [
+    "36",
+    "ООО \"Resurs export group xususiy bandlik agentligi\"",
+    "Бухарская область, Каганский район, Беклар МСГ, к-к Катта-Мачит, д.287",
+    "Очилов Голиб Ражаббоевич\n+998 97 454 45 00\nResursexportgroup@gmail.com",
+    "№ 1218184\n10.12.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"Imkon xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирзо-Улугбекский район, Шахрисабз МСГ, ул. Махтумкули, д.45",
+   "contact": "Маматкулов Рустамжон Хабибуллоевич\n+998(99)315-02-56\nimkonxba.info@gmail.com",
+   "license": "12854",
+   "license_date": "30.12.2025",
+   "raw": [
+    "37",
+    "ООО \"Imkon xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирзо-Улугбекский район, Шахрисабз МСГ, ул. Махтумкули, д.45",
+    "Маматкулов Рустамжон Хабибуллоевич\n+998(99)315-02-56\nimkonxba.info@gmail.com",
+    "№1285474\n30.12.2025 г."
+   ]
+  },
+  {
+   "name": "ООО “Trust migration xususiy bandlik agentligi”",
+   "address": "г. Ташкент, Яккасарайский район, Мухандислар МСГ, ул. Мукимий, д.8/9",
+   "contact": "Киргизбоев Дилмурод Абдухолилович\n+ 998 55 588 78 87\ninfo@trustmigration.uz",
+   "license": "13550",
+   "license_date": "03.02.2026",
+   "raw": [
+    "38",
+    "ООО “Trust migration xususiy bandlik agentligi”",
+    "г. Ташкент, Яккасарайский район, Мухандислар МСГ, ул. Мукимий, д.8/9",
+    "Киргизбоев Дилмурод Абдухолилович\n+ 998 55 588 78 87\ninfo@trustmigration.uz",
+    "№ 1355086\n03.02.2026 г."
+   ]
+  },
+  {
+   "name": "OOO “United careers xususiy bandlik agentligi”",
+   "address": "г. Тошкент, Мирзо-Улугбекский район, Ҳамид Олимжон МСГ, ул. Достоевский, д.6",
+   "contact": "Зиёуддинов Мухаммадзиёхон Мухаммадфойих угли\n+ 998 50 377 73 77\ninfo@uc-pea.com",
+   "license": "13869",
+   "license_date": "18.02.2026",
+   "raw": [
+    "39",
+    "OOO “United careers xususiy bandlik agentligi”",
+    "г. Тошкент, Мирзо-Улугбекский район, Ҳамид Олимжон МСГ, ул. Достоевский, д.6",
+    "Зиёуддинов Мухаммадзиёхон Мухаммадфойих угли\n+ 998 50 377 73 77\ninfo@uc-pea.com",
+    "№ 1386952\n18.02.2026 г."
+   ]
+  },
+  {
+   "name": "OOO “Talantum group xususiy bandlik agentligi”",
+   "address": "г. Тошкент, Яккасарайский район, Бобур, д. 40Б",
+   "contact": "Эргашбоев Мухаммаджон Дилмурод ўғли\n+ 998 95 027 54 55\n+998 95 002 66 88\ntalantumuz@gmail.com",
+   "license": "13917",
+   "license_date": "20.02.2026",
+   "raw": [
+    "40",
+    "OOO “Talantum group xususiy bandlik agentligi”",
+    "г. Тошкент, Яккасарайский район, Бобур, д. 40Б",
+    "Эргашбоев Мухаммаджон Дилмурод ўғли\n+ 998 95 027 54 55\n+998 95 002 66 88\ntalantumuz@gmail.com",
+    "№ 1391781\n20.02.2026 г."
+   ]
+  },
+  {
+   "name": "OOO “Skd man power xususiy bandlik agentligi”",
+   "address": "г. Самарқанд, Юксалиш МСГ, ул. Вохид Абдуллаев, д.19",
+   "contact": "Тошпулатов Жонибек Ганижон уғли\n+998 94 535 99 93\n+ 998 93 040 44 44\n+998 93 040 04 44\nskdmanpowerxba@gmail.com",
+   "license": "14017",
+   "license_date": "25.02.2026",
+   "raw": [
+    "41",
+    "OOO “Skd man power xususiy bandlik agentligi”",
+    "г. Самарқанд, Юксалиш МСГ, ул. Вохид Абдуллаев, д.19",
+    "Тошпулатов Жонибек Ганижон уғли\n+998 94 535 99 93\n+ 998 93 040 44 44\n+998 93 040 04 44\nskdmanpowerxba@gmail.com",
+    "№ 1401708\n25.02.2026 г."
+   ]
+  },
+  {
+   "name": "ООО “Qadam global xususiy bandlik agentligi”",
+   "address": "г. Ташкент, Мирабадский район, Салар МСГ, ул. Ойбек, д.44",
+   "contact": "Яхёев Саидахрор Мурод угли\n+998 55 050 10 01\n+998 50 730 60 48\ninfo@qadamglobal.uz",
+   "license": "14794",
+   "license_date": "31.03.2026",
+   "raw": [
+    "42",
+    "ООО “Qadam global xususiy bandlik agentligi”",
+    "г. Ташкент, Мирабадский район, Салар МСГ, ул. Ойбек, д.44",
+    "Яхёев Саидахрор Мурод угли\n+998 55 050 10 01\n+998 50 730 60 48\ninfo@qadamglobal.uz",
+    "№ 1479485\n31.03.2026 г."
+   ]
+  },
+  {
+   "name": "ООО “Workline xususiy bandlik agentligi”",
+   "address": "г. Ташкент, Юнусабадский район, Мирзо Улугбек МСГ, д. 18а",
+   "contact": "Бекмухамедов Сардор Талатович\n+998 55 588 22 44\nworklinexususiybandlikagentlig@gmail.com",
+   "license": "14819",
+   "license_date": "01.04.2026",
+   "raw": [
+    "43",
+    "ООО “Workline xususiy bandlik agentligi”",
+    "г. Ташкент, Юнусабадский район, Мирзо Улугбек МСГ, д. 18а",
+    "Бекмухамедов Сардор Талатович\n+998 55 588 22 44\nworklinexususiybandlikagentlig@gmail.com",
+    "№ 1481921\n01.04.2026 г."
+   ]
+  },
+  {
+   "name": "ООО “Meros job xususiy bandlik agentligi”",
+   "address": "г. Ташкент, Мирабадский район, ул. Кушкуприк, д.30",
+   "contact": "Таджибаев Давлатжон Абубакирович\n+998 78 113 92 62\ninfo@merosjob.uz",
+   "license": "15055",
+   "license_date": "10.04.2026",
+   "raw": [
+    "44",
+    "ООО “Meros job xususiy bandlik agentligi”",
+    "г. Ташкент, Мирабадский район, ул. Кушкуприк, д.30",
+    "Таджибаев Давлатжон Абубакирович\n+998 78 113 92 62\ninfo@merosjob.uz",
+    "№ 1505525\n10.04.2026 г."
+   ]
+  },
+  {
+   "name": "ООО “Hr job start xususiy bandlik agentligi”",
+   "address": "г. Ташкент, Юнусабадский район, 4-й квартал , д. 64/14",
+   "contact": "Абзалов Жасур Тойирович\n+998 99 899 32 35\nabzalovadilya2@gmail.com",
+   "license": "15148",
+   "license_date": "14.04.2026",
+   "raw": [
+    "45",
+    "ООО “Hr job start xususiy bandlik agentligi”",
+    "г. Ташкент, Юнусабадский район, 4-й квартал , д. 64/14",
+    "Абзалов Жасур Тойирович\n+998 99 899 32 35\nabzalovadilya2@gmail.com",
+    "№ 1514850\n14.04.2026 г."
+   ]
+  },
+  {
+   "name": "ООО “Mora work group xususiy bandlik agentligi”",
+   "address": "г. Самарканд, ул. Ал-Хоразмий, дом 79, кв. 9-офис",
+   "contact": "Шарабов Азизбек Аслиддинович\n+998 99 281 83 87\n+998 97 395 00 05 Sharabov96@bk.ru",
+   "license": "15636",
+   "license_date": "05.05.2026",
+   "raw": [
+    "46",
+    "ООО “Mora work group xususiy bandlik agentligi”",
+    "г. Самарканд, ул. Ал-Хоразмий, дом 79, кв. 9-офис",
+    "Шарабов Азизбек Аслиддинович\n+998 99 281 83 87\n+998 97 395 00 05 Sharabov96@bk.ru",
+    "№ 1563632\n05.05.2026 г."
+   ]
+  },
+  {
+   "name": "ООО \"Jobex xususiy bandlik agentligi\"",
+   "address": "г. Ташкент, Мирзо-Улугбекский район, МСГ Шукур Бурханов, ул. Буюк Ипак Йули, 234-а",
+   "contact": "Юлдашов Мухаммадюсуф Дилмухаммад угли\n+998 97 188 88 66\n+998 94 646 33 77\nfcguliston@gmail.com",
+   "license": "92708",
+   "license_date": "29.07.2025",
+   "raw": [
+    "47",
+    "ООО \"Jobex xususiy bandlik agentligi\"",
+    "г. Ташкент, Мирзо-Улугбекский район, МСГ Шукур Бурханов, ул. Буюк Ипак Йули, 234-а",
+    "Юлдашов Мухаммадюсуф Дилмухаммад угли\n+998 97 188 88 66\n+998 94 646 33 77\nfcguliston@gmail.com",
+    "№927088\n29.07.2025 г."
+   ]
+  },
+  {
+   "name": "ООО \"One jobs xususiy bandlik agentligi\"",
+   "address": "Андижанская область, город Андижан, МСГ Мустакиллик, улица Миллий Тикланиш, дом 1/Б",
+   "contact": "Рахимов Асадулло Олимжонович\n+998 74 224 44 77\n+998 93 910 33 77\n+998 97 676 33 77\nasadulloh@onegroup.uz",
+   "license": "19199",
+   "license_date": "19.10.2026",
+   "raw": [
+    "48",
+    "ООО \"One jobs xususiy bandlik agentligi\"",
+    "Андижанская область, город Андижан, МСГ Мустакиллик, улица Миллий Тикланиш, дом 1/Б",
+    "Рахимов Асадулло Олимжонович\n+998 74 224 44 77\n+998 93 910 33 77\n+998 97 676 33 77\nasadulloh@onegroup.uz",
+    "№1919952\n19.10.2026"
+   ]
+  }
+ ]
+}

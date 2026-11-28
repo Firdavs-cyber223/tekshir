@@ -1,0 +1,12 @@
+﻿{
+  "name": "Tekshir — ish taklifini tekshiring",
+  "short_name": "Tekshir",
+  "description": "Chet elda ishga ketishdan oldin ish taklifi va agentlikni tekshiring.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#0f3d6e",
+  "lang": "uz",
+  "icons": [ { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" } ]
+}

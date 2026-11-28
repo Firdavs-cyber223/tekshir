@@ -1,0 +1,194 @@
+{
+  "note": "Warning signs of labour-migration job scams. Patterns are case-insensitive regexes matched against the text after Uzbek Cyrillic is transliterated to Latin. Russian patterns are matched against the original text. Weights: 3 = strong sign, 2 = clear sign, 1 = weak sign. Sources: Uzbekistan Migration Agency (gov.uz/migration), prosecutors' statements on the 2026 Korea job-scam case (kun.uz), official EPS fees (RTVI 2026).",
+  "levels": { "yellow": 3, "red": 6 },
+  "flags": [
+    {
+      "id": "guarantee",
+      "weight": 3,
+      "uz": ["kafolat", "100 ?%", "aniq (yuboramiz|ketasiz|olasiz)", "garant", "albatta (viza|ish)"],
+      "ru": ["гарант", "100 ?%", "точно (отправим|уедете)", "без отказ"],
+      "title": { "uz": "\"Kafolatlangan\" viza yoki ish", "ru": "\"Гарантированная\" виза или работа" },
+      "why": {
+        "uz": "Hech kim vizani kafolatlay olmaydi: qarorni chet el davlati qabul qiladi. Prokuratura bunday va'dalarni firibgarlikning birinchi belgisi deb ataydi.",
+        "ru": "Никто не может гарантировать визу: решение принимает другая страна. Прокуратура называет такие обещания первым признаком мошенничества."
+      }
+    },
+    {
+      "id": "no_queue",
+      "weight": 3,
+      "uz": ["navbatsiz", "navbatda turmasdan", "tez (yuboramiz|chiqaramiz)", "kvota bor", "maxsus kvota", "tanish orqali", "tanishimiz bor"],
+      "ru": ["без очеред", "вне очеред", "есть квот", "спецквот", "через знаком", "свои люди"],
+      "title": { "uz": "\"Navbatsiz\" yoki \"tanish orqali\"", "ru": "\"Без очереди\" или \"через знакомых\"" },
+      "why": {
+        "uz": "Rasmiy yo'lda hamma bir xil tartibda tanlanadi. \"Maxsus kvota\" yoki \"tanish orqali\" degan gaplar — firibgarlik yoki korrupsiya.",
+        "ru": "В официальном порядке все отбираются одинаково. \"Спецквота\" и \"через знакомых\" — это мошенничество или коррупция."
+      }
+    },
+    {
+      "id": "no_exam",
+      "weight": 3,
+      "uz": ["imtihonsiz", "imtihon(siz| kerak emas| shart emas)", "topik(siz| kerak emas| shart emas)", "til bilish shart emas", "tilni bilmasangiz ham"],
+      "ru": ["без экзамен", "экзамен не нуж", "без topik", "topik не нуж", "язык знать не нуж", "без знания язык"],
+      "title": { "uz": "\"Imtihonsiz\" Koreya", "ru": "Корея \"без экзамена\"" },
+      "why": {
+        "uz": "Koreyaga E-9 vizasi bilan ishga borish uchun EPS-TOPIK imtihoni majburiy. \"Imtihonsiz\" degani — yolg'on.",
+        "ru": "Для работы в Корее по визе E-9 экзамен EPS-TOPIK обязателен. \"Без экзамена\" — это ложь."
+      }
+    },
+    {
+      "id": "prepay",
+      "weight": 3,
+      "uz": ["oldindan.{0,40}to'la", "avval.{0,40}to'la", "oldin.{0,25}pul", "avans", "zalog", "garov puli", "kartaga.{0,20}(o'tkaz|tashla)", "click qil", "payme qil", "to'lovni oldin"],
+      "ru": ["предоплат", "сначала.{0,30}оплат", "оплата вперед", "заранее.{0,20}(оплат|плат)", "(оплат|плат)\\w*.{0,20}заранее", "залог", "переведите.{0,20}на карт", "скиньте.{0,20}на карт", "аванс"],
+      "title": { "uz": "Oldindan pul so'rash", "ru": "Требуют деньги заранее" },
+      "why": {
+        "uz": "Ko'p firibgarlar ishga yubormasdan oldin katta pul oladi va yo'qoladi. Hech qachon shaxsiy kartaga pul o'tkazmang.",
+        "ru": "Многие мошенники берут крупную сумму до отправки и исчезают. Никогда не переводите деньги на личную карту."
+      }
+    },
+    {
+      "id": "big_money",
+      "weight": 2,
+      "uz": [],
+      "ru": [],
+      "auto": "money",
+      "title": { "uz": "Juda katta to'lov", "ru": "Очень большая сумма" },
+      "why": {
+        "uz": "Rasmiy narxlar ancha kichik: EPS-TOPIK imtihoni taxminan 28$, Agentlikning Koreya uchun xizmat haqi 4,4 mln so'm. Minglab dollar so'rashsa — ehtiyot bo'ling.",
+        "ru": "Официальные цены намного меньше: экзамен EPS-TOPIK около $28, сбор Агентства для Кореи 4,4 млн сумов. Если просят тысячи долларов — будьте осторожны."
+      }
+    },
+    {
+      "id": "korea_private",
+      "weight": 3,
+      "uz": [],
+      "ru": [],
+      "auto": "korea_private",
+      "title": { "uz": "Koreyaga xususiy vositachi orqali", "ru": "Корея через частного посредника" },
+      "why": {
+        "uz": "Koreya bilan memorandum bo'yicha fuqarolarni Koreyaga ishga faqat davlat Migratsiya agentligi yuborishi mumkin. Xususiy \"agentlar\" Koreya ishini sota olmaydi.",
+        "ru": "По меморандуму с Кореей отправлять граждан на работу в Корею может только государственное Агентство миграции. Частные \"агенты\" не могут продавать работу в Корее."
+      }
+    },
+    {
+      "id": "tourist_visa",
+      "weight": 3,
+      "uz": ["turist(ik)? viza (bilan|orqali)", "turistik vizada ishla", "mehmon vizasi bilan ishla"],
+      "ru": ["туристическ\\w* виз\\w* (работ|на работ)", "по туристической", "гостев\\w* виз\\w* работ"],
+      "title": { "uz": "Turistik viza bilan ishlash", "ru": "Работа по туристической визе" },
+      "why": {
+        "uz": "Turistik vizada ishlash noqonuniy: sizni ushlab, deport qilishlari va qayta kirishni taqiqlashlari mumkin.",
+        "ru": "Работать по туристической визе незаконно: вас могут задержать, депортировать и запретить въезд."
+      }
+    },
+    {
+      "id": "passport",
+      "weight": 2,
+      "uz": ["pasport\\w*.{0,20}(qoldir|bering|berasiz|topshir|olib qol)", "hujjat\\w*.{0,20}bizda", "pasport bizda"],
+      "ru": ["паспорт\\w*.{0,20}(остав|сда|отда|забер)", "паспорт будет у нас", "документы.{0,15}у нас"],
+      "title": { "uz": "Pasportni olib qo'yish", "ru": "Забирают паспорт" },
+      "why": {
+        "uz": "Ish beruvchi yoki vositachi pasportingizni olib qolishga haqli emas. Bu majburiy mehnat belgisi bo'lishi mumkin.",
+        "ru": "Работодатель или посредник не имеет права забирать ваш паспорт. Это может быть признаком принудительного труда."
+      }
+    },
+    {
+      "id": "too_good",
+      "weight": 2,
+      "uz": [],
+      "ru": [],
+      "auto": "salary",
+      "title": { "uz": "Ishonib bo'lmas maosh", "ru": "Нереально высокая зарплата" },
+      "why": {
+        "uz": "Oddiy ish uchun juda katta maosh va'da qilish — odamlarni aldab pul olishning keng tarqalgan usuli.",
+        "ru": "Обещание огромной зарплаты за простую работу — частый способ выманить деньги."
+      }
+    },
+    {
+      "id": "urgent",
+      "weight": 1,
+      "uz": ["faqat bugun", "tez(roq)? ulgur", "joy kam qoldi", "oxirgi joy", "shoshiling", "ertaga kech"],
+      "ru": ["только сегодня", "успейте", "мест(а)? мало", "последние мест", "срочно оплат"],
+      "title": { "uz": "Shoshiltirish", "ru": "Торопят" },
+      "why": {
+        "uz": "\"Faqat bugun\", \"joy kam qoldi\" — sizni o'ylab ko'rmasdan pul to'lashga majburlash usuli.",
+        "ru": "\"Только сегодня\", \"мест мало\" — способ заставить заплатить, не подумав."
+      }
+    },
+    {
+      "id": "only_messenger",
+      "weight": 2,
+      "uz": ["faqat telegram", "faqat lichka", "lichkaga yoz", "ofis(imiz)? yo'q", "uyga kelib"],
+      "ru": ["только в телеграм", "пишите в личк", "офиса нет", "без офиса"],
+      "title": { "uz": "Ofis yo'q, faqat Telegram", "ru": "Нет офиса, только Telegram" },
+      "why": {
+        "uz": "Litsenziyali agentlikning manzili va litsenziya raqami bo'ladi. Faqat Telegram orqali ishlaydigan \"agent\"ni tekshirib bo'lmaydi.",
+        "ru": "У лицензированного агентства есть адрес и номер лицензии. \"Агента\", работающего только через Telegram, проверить нельзя."
+      }
+    },
+    {
+      "id": "fake_docs",
+      "weight": 3,
+      "uz": ["soxta", "diplom (qilib|yasab) beramiz", "spravka (qilib|yasab) beramiz", "boshqa odam (o'rniga|nomidan)", "o'rningizga imtihon"],
+      "ru": ["поддельн", "сделаем диплом", "сделаем справку", "сдадут за вас", "вместо вас сдаст"],
+      "title": { "uz": "Soxta hujjat yoki boshqa odam imtihoni", "ru": "Поддельные документы или экзамен за вас" },
+      "why": {
+        "uz": "Soxta hujjat yoki o'rningizga imtihon topshirish — jinoyat. Bunday odamlar ushlanib, jinoiy ish ochilgan.",
+        "ru": "Поддельные документы или экзамен вместо вас — это преступление. Таких людей задерживали и возбуждали уголовные дела."
+      }
+    },
+    {
+      "id": "sms_code",
+      "weight": 3,
+      "uz": ["sms ?kod", "tasdiqlash kod", "kodni (yuboring|ayting|tashlang)", "telegram kod", "parol(ingiz)?ni (yuboring|ayting)", "karta (raqami|ma'lumot).{0,25}(yuboring|ayting|tashlang)", "cvv", "karta muddati"],
+      "ru": ["смс[- ]?код", "sms[- ]?код", "код (из|подтвержден)", "(пришлите|скиньте|назовите|отправьте).{0,20}код", "пароль", "cvv", "(номер|данные) карты.{0,20}(пришлите|скиньте|отправьте)", "срок действия карты"],
+      "title": { "uz": "SMS kod, parol yoki karta ma'lumotini so'rash", "ru": "Просят SMS-код, пароль или данные карты" },
+      "why": {
+        "uz": "Hech qanday rasmiy agentlik SMS kod, parol yoki karta ma'lumotini so'ramaydi. Bu kod bilan firibgarlar Telegram akkauntingiz yoki kartangizni egallab oladi. Hech kimga bermang!",
+        "ru": "Ни одно официальное агентство не просит SMS-код, пароль или данные карты. С этим кодом мошенники захватывают ваш Telegram или карту. Никому не сообщайте!"
+      }
+    },
+    {
+      "id": "lottery",
+      "weight": 3,
+      "uz": ["yutdingiz", "g'olib bo'ldingiz", "lotereya", "green ?card yutu", "omadli tanlandingiz", "bepul viza yutu"],
+      "ru": ["вы выиграли", "вы победили", "лотере", "розыгрыш виз", "бесплатн\\w* виз\\w* выигр", "вас выбрали"],
+      "title": { "uz": "\"Siz yutdingiz\" xabari", "ru": "Сообщение \"Вы выиграли\"" },
+      "why": {
+        "uz": "\"Viza yutdingiz\" yoki \"lotereyada g'olib bo'ldingiz\" degan xabarlar — keyin \"rasmiylashtirish uchun\" pul so'rash uchun qilingan tuzoq.",
+        "ru": "Сообщения \"вы выиграли визу\" или \"вы победили в лотерее\" — ловушка, чтобы потом попросить деньги \"за оформление\"."
+      }
+    },
+    {
+      "id": "fake_site",
+      "weight": 3,
+      "uz": [],
+      "ru": [],
+      "auto": "fake_site",
+      "title": { "uz": "Soxta \"rasmiy\" sayt", "ru": "Поддельный \"официальный\" сайт" },
+      "why": {
+        "uz": "Havola rasmiy saytga o'xshatilgan, lekin u emas. Rasmiy sayt — faqat gov.uz (masalan gov.uz/oz/migration). Bunday saytga ma'lumot va pul kiritmang.",
+        "ru": "Ссылка похожа на официальную, но это не она. Официальный сайт — только gov.uz (например gov.uz/ru/migration). Не вводите там данные и не платите."
+      }
+    },
+    {
+      "id": "short_link",
+      "weight": 1,
+      "uz": [],
+      "ru": [],
+      "auto": "short_link",
+      "title": { "uz": "Yashirin (qisqartirilgan) havola", "ru": "Скрытая (короткая) ссылка" },
+      "why": {
+        "uz": "bit.ly kabi qisqa havolalar qayerga olib borishini yashiradi. Ochishdan oldin ehtiyot bo'ling.",
+        "ru": "Короткие ссылки вроде bit.ly скрывают, куда ведут. Будьте осторожны, прежде чем открывать."
+      }
+    }
+  ],
+  "official_domains": ["gov.uz", "my.gov.uz", "lex.uz", "eps.hrdkorea.or.kr", "hrdkorea.or.kr", "mfa.uz"],
+  "lookalike_words": ["gov", "migrat", "migratsiya", "migration", "agentlik", "eps", "topik", "hrd", "korea", "vazirlik", "ministry", "uzbekistan-gov"],
+  "short_link_hosts": ["bit.ly", "tinyurl.com", "cutt.ly", "t.ly", "is.gd", "goo.su", "clck.ru", "shorturl.at", "rb.gy", "tiny.cc", "s.id", "u.to"],
+  "safe_signs": [
+    { "id": "license", "uz": ["litsenziya", "litsenziya raqami"], "ru": ["лицензи"] },
+    { "id": "official", "uz": ["migratsiya agentligi", "gov\\.uz", "eps-topik"], "ru": ["агентств\\w* миграц", "gov\\.uz", "eps-topik"] }
+  ]
+}
