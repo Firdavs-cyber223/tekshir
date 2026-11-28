@@ -61,10 +61,12 @@
     const P = new URLSearchParams(location.search);   // deep links: ?lang= ?text= ?ex= ?tab= ?q=
     if (P.get("lang") === "uz" || P.get("lang") === "ru") lang = P.get("lang");
     render();
-    const text = (P.get("text") || "").slice(0, 3000);
+    // share target: Android "Share → Tekshir" sends title/text/url
+    const text = [P.get("title"), P.get("text"), P.get("url")].filter(Boolean).join("\n").slice(0, 3000);
     if (text) { $("offer").value = text; doCheck(true); }
     else if (P.get("ex")) { $("offer").value = EXAMPLES[+P.get("ex")] || ""; doCheck(true); }
-    if (["check", "agency", "scams", "help", "report"].includes(P.get("tab"))) show(P.get("tab"));
+    const tab = P.get("tab") === "report" ? "tools" : P.get("tab");
+    if (["check", "agency", "scams", "help", "tools"].includes(tab)) show(tab);
     if (P.get("q")) { $("agQ").value = P.get("q").slice(0, 100); doAgency(); }
   }
 
@@ -77,7 +79,7 @@
     set("pasteBtn", x.paste); set("clearBtn", x.clear); set("liveNote", x.live); set("agSub", x.agSub); set("sosSub", x.sos); set("sosGo", x.go + " →");
     set("scamsTitle", x.scamsTitle); set("scamsSub", x.scamsSub); set("histTitle", x.histTitle); set("histNote", x.histNote); set("histClear", x.histClear);
     set("pricesTitle", x.pricesTitle); set("rightsTitle", x.rightsTitle); set("privacy", x.privacy);
-    set("tabScams", x.tab_scams); set("tabHelp", x.tab_help);
+    set("tabScams", x.tab_scams); set("tabHelp", x.tab_help); set("tabTools", lang === "uz" ? "Asboblar" : "Инструменты");
     set("disclaimer", C.disclaimer[lang]);
     document.querySelectorAll("[data-t]").forEach((e) => (e.textContent = U[e.dataset.t]));
     $("offer").placeholder = lang === "uz" ? "Masalan: Koreyaga imtihonsiz yuboramiz, oldindan 2000$..." : "Например: отправим в Корею без экзамена, предоплата 2000$...";
@@ -89,6 +91,7 @@
     $("reportBtn").href = `https://t.me/${BOT}?start=report`;
     renderHistory();
     if (last) doCheck(true); if ($("agQ").value) doAgency();
+    document.dispatchEvent(new CustomEvent("tekshir:render", { detail: { lang, C, RF, AG, check: (t) => Tekshir.check(t, RF, AG), esc, haptic } }));
   }
 
   function gauge(level, score) {

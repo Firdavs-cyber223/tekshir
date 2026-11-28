@@ -2,11 +2,22 @@
   "name": "Tekshir — ish taklifini tekshiring",
   "short_name": "Tekshir",
   "description": "Chet elda ishga ketishdan oldin ish taklifi va agentlikni tekshiring.",
+  "id": "./",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6fa",
-  "theme_color": "#0f3d6e",
+  "theme_color": "#0b2d57",
   "lang": "uz",
-  "icons": [ { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" } ]
+  "categories": ["utilities", "security"],
+  "icons": [ { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" } ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  },
+  "shortcuts": [
+    { "name": "Agentlikni tekshirish", "url": "./index.html?tab=agency" },
+    { "name": "To'lashdan oldin", "url": "./index.html?tab=tools" }
+  ]
 }
