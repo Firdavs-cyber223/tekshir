@@ -40,6 +40,14 @@
 
   let C, RF, AG, lang = safeGet("lang") || "uz", last = null, liveTimer = null;
   const $ = (id) => document.getElementById(id);
+  let toastTimer = 0;
+  function toast(msg) {          // short message at the bottom, so no button ever "does nothing"
+    let t = $("toast");
+    if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+    t.textContent = msg; t.classList.add("on");
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("on"), 3800);
+  }
+  window.TekshirToast = toast;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const COL = { red: "var(--red)", yellow: "var(--amber)", green: "var(--green)" };
   function safeGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -172,7 +180,21 @@
     $("offer").addEventListener("blur", () => { if ($("offer").value.trim()) doCheck(false); });
     $("clearBtn").addEventListener("click", () => { $("offer").value = ""; doCheck(true); $("offer").focus(); });
     $("agQ").addEventListener("input", doAgency);
-    $("pasteBtn").addEventListener("click", async () => { try { $("offer").value = (await navigator.clipboard.readText()).slice(0, 3000); doCheck(false); } catch (e) { $("offer").focus(); } });
+    $("pasteBtn").addEventListener("click", async () => {
+      const no = lang === "uz" ? "Telefon nusxani o'qishga ruxsat bermadi. Maydonni bosib turing va «Qo'yish»ni tanlang." : "Телефон не дал прочитать буфер. Нажмите и удерживайте поле и выберите «Вставить».";
+      const empty = lang === "uz" ? "Nusxada matn yo'q. Avval e'lon matnini nusxalang." : "В буфере нет текста. Сначала скопируйте объявление.";
+      try {
+        if (!navigator.clipboard || !navigator.clipboard.readText) throw new Error("no clipboard");
+        const t = (await navigator.clipboard.readText() || "").trim();
+        if (!t) { toast(empty); $("offer").focus(); return; }
+        $("offer").value = t.slice(0, 3000); doCheck(false);
+      } catch (e) { toast(no); $("offer").focus(); }
+    });
+    document.addEventListener("click", (e) => {   // inside Telegram, t.me links must go through Telegram itself
+      const a = e.target.closest('a[href^="https://t.me/"]');
+      const tg = window.Telegram && window.Telegram.WebApp;
+      if (a && tg && tg.initData && tg.openTelegramLink) { e.preventDefault(); tg.openTelegramLink(a.href); }
+    });
     $("histClear").addEventListener("click", () => { safeSet(HIST_KEY, "[]"); renderHistory(); });
     $("chips").addEventListener("click", (e) => { const c = e.target.closest(".chip"); if (c) { $("offer").value = EXAMPLES[+c.dataset.ex]; doCheck(false); } });
     document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => { lang = b.dataset.l; safeSet("lang", lang); render(); }));

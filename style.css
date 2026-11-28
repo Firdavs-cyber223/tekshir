@@ -170,6 +170,13 @@ textarea:focus, input:focus { outline: none; border-color: var(--accent); box-sh
           background: linear-gradient(135deg, #2563eb, #0b2d57); color: #fff; display: flex; align-items: center; gap: 8px; font-weight: 800;
           box-shadow: 0 10px 24px rgba(11, 45, 87, .35); }
 .as-fab span { font-size: 20px; }
+/* compact round button so it never covers the main buttons; label stays for screen readers */
+.as-fab { width: 54px; height: 54px; padding: 0; justify-content: center; }
+.as-fab b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.toast { position: fixed; left: 16px; right: 16px; bottom: calc(96px + env(safe-area-inset-bottom)); z-index: 30; padding: 12px 14px; border-radius: 14px;
+         background: #111827; color: #fff; font-size: 14px; line-height: 1.35; box-shadow: 0 10px 30px rgba(0,0,0,.35);
+         opacity: 0; transform: translateY(10px); pointer-events: none; transition: opacity .2s, transform .2s; }
+.toast.on { opacity: 1; transform: none; }
 .as-sheet { position: fixed; inset: 0; z-index: 20; background: var(--bg); display: flex; flex-direction: column; transform: translateY(100%); transition: transform .28s cubic-bezier(.2,.8,.2,1); }
 .as-sheet.on { transform: none; }
 .as-head { display: flex; align-items: center; gap: 10px; padding: calc(12px + env(safe-area-inset-top)) 16px 12px; background: linear-gradient(160deg, #0b2d57, #1b55a3); color: #fff; }

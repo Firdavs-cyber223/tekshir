@@ -71,7 +71,12 @@
 
   function checkContract() {
     const u = U(), raw = ($("ctrText").value || "").slice(0, 20000);
-    if (raw.trim().length < 20) { $("ctrRes").innerHTML = ""; return; }
+    if (raw.trim().length < 20) {
+      $("ctrRes").innerHTML = "";
+      if (window.TekshirToast) window.TekshirToast(ctx.lang === "uz" ? "Avval shartnoma matnini qo'ying (kamida bir necha qator)." : "Сначала вставьте текст договора (хотя бы несколько строк).");
+      $("ctrText").focus();
+      return;
+    }
     const txt = raw + "\n" + lat(raw);
     const have = NEED.map((n) => ({ n, ok: n.re.test(txt) }));
     const bad = BAD.filter((b) => b.re.test(txt));

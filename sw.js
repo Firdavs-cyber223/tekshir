@@ -1,5 +1,5 @@
-﻿// Offline support: the whole app (checker + official agency list + guides) works without internet after the first visit.
-const CACHE = "tekshir-v8";
+// Offline support: the whole app (checker + official agency list + guides) works without internet after the first visit.
+const CACHE = "tekshir-v9";
 const FILES = ["./", "index.html", "style.css", "app.js", "tools.js", "shot.js", "extras.js", "assistant.js", "checker.js", "manifest.json", "icon.svg",
   "content.json", "redflags.json", "agencies.json"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
