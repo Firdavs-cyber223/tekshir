@@ -19,6 +19,7 @@
   <script src="tools.js" defer></script>
   <script src="shot.js" defer></script>
   <script src="extras.js" defer></script>
+  <script src="assistant.js" defer></script>
 </head>
 <body>
   <section class="hero">
@@ -133,6 +134,21 @@
       <span class="go" id="sosGo"></span>
     </a>
     <p class="disc" id="disclaimer"></p>
+  </div>
+
+  <button class="as-fab" type="button" id="asFab"><span>💬</span><b id="asFabTxt"></b></button>
+  <div class="as-sheet" id="asSheet" role="dialog" aria-labelledby="asTitle">
+    <div class="as-head">
+      <img src="icon.svg" alt="" />
+      <div><b id="asTitle"></b><small id="asSub"></small></div>
+      <button type="button" id="asClose" aria-label="close">✕</button>
+    </div>
+    <div class="as-msgs" id="asMsgs" aria-live="polite"></div>
+    <p class="as-note" id="asNote"></p>
+    <form class="as-form" id="asForm" autocomplete="off">
+      <textarea id="asIn" rows="1" maxlength="3000"></textarea>
+      <button type="submit" id="asSend"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
   </div>
 
   <nav aria-label="menu">
